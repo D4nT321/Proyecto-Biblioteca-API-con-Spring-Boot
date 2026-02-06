@@ -1,0 +1,60 @@
+### Listar todos
+POST http://localhost:8081/api/libros
+Content-Type: application/json
+
+
+{
+   
+  "titulo": "Cien años de soledad",
+  "autor": "Gabriel García Márquez",
+  "isbn": "978-8439724115",
+  "anioPublicacion": 1967,
+  "genero": "Novela",
+  "estado": "Disponible"
+}
+
+### Buscar por ID
+GET http://localhost:8081/api/libros/99
+Content-Type: application/json 
+
+### Crear libro
+POST http://localhost:8081/api/libros
+Content-Type: application/json
+
+{
+  
+  "errores": {
+    "titulo": "El título es obligatorio",
+    "autor": "El autor es obligatorio",
+    "anioPublicacion": "El año de publicación no es válido"
+  }
+
+} 
+
+### Actualizar libro
+PUT http://localhost:8081/api/libros 
+Content-Type: application/json
+
+{
+  "titulo": "Dante",
+  "autor": "Rainer",
+  "isbn": "5487847-54",
+  "anioPublicacion": 1999,
+  "genero": "Novela",
+  "estado": "Disponible"
+}
+
+### Eliminar libro
+Delete http://localhost:8081/api/libros
+Content-Type: application/json
+{
+   
+  "titulo": "Cien años de soledad",
+  "autor": "Gabriel García Márquez",
+  "isbn": "978-8439724115",
+  "anioPublicacion": 1967,
+  "genero": "Novela",
+  "estado": "Disponible" 
+}
+
+
